@@ -1,16 +1,21 @@
-# React + Vite
+# APS Filtros — Simulador de Filtros Digitais (PDS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Simulador interativo para **Processamento Digital de Sinais (PDS)**, focado em análise e visualização de resposta em frequência para filtros **FIR** (ex.: passa-faixa de fase linear com janela de Hann) e **IIR**.
 
-Currently, two official plugins are available:
+- **Aplicação em produção:** [aps-filtros.vercel.app](https://aps-filtros.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack
 
-## React Compiler
+- **React 19** + **Vite**
+- **Recharts** + **Lucide React**
+- **Tailwind CSS v4**
+- **Deploy:** Vercel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Como rodar localmente
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+git clone https://github.com/juliosadesign/aps-filtros.git
+cd aps-filtros
+npm install
+npm run dev
+```
